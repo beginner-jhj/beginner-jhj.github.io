@@ -4,4 +4,4 @@ draft = false
 title = "beginner-jhj's blog"
 +++
 
-I'm a CS student at CS student at KNU. Building Livero, a vector DB on ESP32-S3.
+I'm a CS student at CS student at KNU. Building Livero, a vector DB for edge evironments.
