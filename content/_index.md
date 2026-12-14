@@ -6,4 +6,4 @@ title = "beginner-jhj's blog"
 
 I'm a CS student at KNU. 
 
-Building Livero, a vector DB for edge evironments.
+Building Livero, a vector DB for edge environments.
