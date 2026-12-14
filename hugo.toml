@@ -5,4 +5,4 @@ theme = 'hugo-bearblog'
 
 [[menu.main]]
     name="Posts"
-    url="./posts/"
+    url="/posts/"
