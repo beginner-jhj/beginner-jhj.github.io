@@ -2,3 +2,7 @@ baseURL = 'https://beginner-jhj.github.io/'
 locale = 'en-us'
 title = "beginner-jhj's blog"
 theme = 'hugo-bearblog'
+
+[[menu.main]]
+    name="Posts"
+    url="./posts/"
