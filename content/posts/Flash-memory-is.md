@@ -34,7 +34,7 @@ It gets a positive voltage to pull electrons (program) from the channel that get
 
 - **Floating Gate**: It stores electrons. It's enclosed with insulating layers and not connected to any wires, which makes it floating; and also non-volatile feature comes from this structure.
 
-- **Tunnel oxide**: This is also an insulating layer that keeps electrons inside the floating gate. It's the main door that electrons must pass. This layer cannot be overcome at usual energy, but can be tunneled when a high voltage is applied that makes its energy barrier thin enough to be passed. Tunnel oxide gets damageㅇ whenever program and erase are run, which determines the lifespan of the flash memory.
+- **Tunnel oxide**: This is also an insulating layer that keeps electrons inside the floating gate. It's the main door that electrons must pass. This layer cannot be overcome at usual energy, but can be tunneled when a high voltage is applied that makes its energy barrier thin enough to be passed. Tunnel oxide gets damaged whenever program and erase are run, which determines the lifespan of the flash memory.
 
 - **Source Line**: This is a line connected to source area. This is a departure where electrons come from. This is usually 0V to make electrons flow from here to higher voltage (drain area). One source line is shared by multiple cells horizontally. 
 
@@ -91,7 +91,7 @@ Those places are likely to write and erase often and require lots of storage.
 - Router
 - Electronic Control Unit in automobiles.
 
-Those places are likely to do **XIP(eXecute In Place)** and need **higher reliability**.
+Those places are likely to do **XIP (eXecute In Place)** and need **higher reliability**.
 
 ### References
 
